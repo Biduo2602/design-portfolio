@@ -24,6 +24,21 @@ import enews01Full from '../assets/works/enews-01-full.jpg'
 import alumniThumb from '../assets/works/alumni-thumb.webp'
 import alumni03Full from '../assets/works/alumni-03-full.jpg'
 import alumni05Full from '../assets/works/alumni-05-full.jpg'
+import ptHomeHero from '../assets/works/pt-home-hero.webp'
+import ptHomeFull from '../assets/works/pt-home-full.jpg'
+import ptDetailThumb from '../assets/works/pt-detail-thumb.webp'
+import ptDetailFull from '../assets/works/pt-detail-full.jpg'
+import ptSolutionThumb from '../assets/works/pt-solution-thumb.webp'
+import ptSolutionFull from '../assets/works/pt-solution-full.jpg'
+import ptMfrThumb from '../assets/works/pt-mfr-thumb.webp'
+import ptMfrFull from '../assets/works/pt-mfr-full.jpg'
+import ptBlogThumb from '../assets/works/pt-blog-thumb.webp'
+import ptBlogFull from '../assets/works/pt-blog-full.jpg'
+import ptMobileThumb from '../assets/works/pt-mobile-thumb.webp'
+import ptMHomeFull from '../assets/works/pt-m-home-full.jpg'
+import ptMDetailFull from '../assets/works/pt-m-detail-full.jpg'
+import devPortfolioThumb from '../assets/works/dev-portfolio-thumb.webp'
+import devPortfolioFull from '../assets/works/dev-portfolio-full.jpg'
 import tlitPosters from '../assets/works/tlit-posters.webp'
 import tlitMajors from '../assets/works/tlit-majors.webp'
 import tlitVuon from '../assets/works/tlit-vuon.webp'
@@ -425,8 +440,8 @@ export const projects = [
     },
     points: [
       {
-        en: 'prostech.vn: customised WordPress UI/UX for faster pages and clearer product browsing.',
-        vi: 'prostech.vn: tùy biến UI/UX WordPress để trang tải nhanh hơn và xem sản phẩm rõ ràng hơn.',
+        en: 'prostech.vn: customised WordPress UI/UX for faster pages and clearer product browsing, responsive down to mobile.',
+        vi: 'prostech.vn: tùy biến UI/UX WordPress để trang tải nhanh hơn, xem sản phẩm rõ ràng hơn và hiển thị tốt trên điện thoại.',
       },
       {
         en: 'Portfolio sites: bilingual, responsive layouts with a shared type and colour system.',
@@ -436,9 +451,20 @@ export const projects = [
     tools: ['Figma', 'WordPress', 'HTML / CSS', 'React'],
     link: 'https://portfolio.duong-bui.workers.dev',
     shots: [
-      { caption: { en: 'prostech.vn — home page', vi: 'prostech.vn — trang chủ' } },
-      { caption: { en: 'prostech.vn — product page', vi: 'prostech.vn — trang sản phẩm' } },
-      { caption: { en: 'Developer portfolio', vi: 'Portfolio lập trình' } },
+      { src: ptHomeHero, w: 1440, h: 619, ratio: '1440 / 619', full: ptHomeFull, fw: 1200, fh: 3938, caption: { en: 'prostech.vn — home page', vi: 'prostech.vn — trang chủ' } },
+      { src: ptDetailThumb, w: 960, h: 720, full: ptDetailFull, fw: 1200, fh: 1618, caption: { en: 'prostech.vn — product page', vi: 'prostech.vn — trang sản phẩm' } },
+      { src: ptSolutionThumb, w: 960, h: 720, full: ptSolutionFull, fw: 1200, fh: 5000, caption: { en: 'prostech.vn — solution page (Industrial Adhesive)', vi: 'prostech.vn — trang giải pháp (Industrial Adhesive)' } },
+      { src: ptMfrThumb, w: 960, h: 720, full: ptMfrFull, fw: 1200, fh: 4252, caption: { en: 'prostech.vn — products by manufacturer', vi: 'prostech.vn — sản phẩm theo nhà sản xuất' } },
+      { src: ptBlogThumb, w: 960, h: 720, full: ptBlogFull, fw: 1200, fh: 1973, caption: { en: 'prostech.vn — blog', vi: 'prostech.vn — blog' } },
+      {
+        src: ptMobileThumb, w: 960, h: 720,
+        caption: { en: 'prostech.vn on mobile', vi: 'prostech.vn trên điện thoại' },
+        items: [
+          { src: ptMobileThumb, w: 960, h: 720, full: ptMHomeFull, fw: 540, fh: 8495, caption: { en: 'prostech.vn on mobile — home page', vi: 'prostech.vn trên điện thoại — trang chủ' } },
+          { src: ptMobileThumb, w: 960, h: 720, full: ptMDetailFull, fw: 540, fh: 5738, caption: { en: 'prostech.vn on mobile — product page', vi: 'prostech.vn trên điện thoại — trang sản phẩm' } },
+        ],
+      },
+      { src: devPortfolioThumb, w: 960, h: 720, full: devPortfolioFull, fw: 1200, fh: 8384, caption: { en: 'Developer portfolio', vi: 'Portfolio lập trình' } },
     ],
   },
 ]
