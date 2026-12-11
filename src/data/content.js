@@ -1,0 +1,367 @@
+import illustratorIcon from '../assets/tech/illustrator.svg'
+import photoshopIcon from '../assets/tech/photoshop.svg'
+import figmaIcon from '../assets/tech/figma.svg'
+import canvaIcon from '../assets/tech/canva.svg'
+import wordpressIcon from '../assets/tech/wordpress.svg'
+import htmlIcon from '../assets/tech/html5.svg'
+import cssIcon from '../assets/tech/css3.svg'
+
+// All portfolio content lives here, so updating the CV never touches the components.
+// A value is either a plain string (same in every language) or { en, vi }.
+
+export const profile = {
+  name: 'Bui Binh Duong',
+  shortName: 'Duong Bui',
+  initials: 'DB',
+  role: { en: 'Graphic Designer', vi: 'Thiết kế đồ họa' },
+  location: { en: 'Hanoi, Vietnam', vi: 'Hà Nội, Việt Nam' },
+  email: 'duong.binhbui2602@gmail.com',
+  phone: '+84 353 948 466',
+  phoneHref: 'tel:+84353948466',
+  linkedin: 'https://www.linkedin.com/in/b%C3%B9i-b%C3%ACnh-d%C6%B0%C6%A1ng-232986259/',
+  linkedinLabel: 'linkedin.com/in/bùi-bình-dương',
+  // The developer portfolio: linked as "the other side" of the profile.
+  devPortfolio: 'https://portfolio.duong-bui.workers.dev',
+  devPortfolioLabel: 'portfolio.duong-bui.workers.dev',
+  cv: '/Bui-Binh-Duong-CV.pdf',
+  // Put a portrait at public/avatar.jpg — the About section falls back to initials if it is missing.
+  avatar: '/avatar.jpg',
+  year: '2026',
+}
+
+export const ui = {
+  nav: {
+    about: { en: 'About', vi: 'Giới thiệu' },
+    skills: { en: 'Skills', vi: 'Kỹ năng' },
+    experience: { en: 'Experience', vi: 'Kinh nghiệm' },
+    projects: { en: 'Works', vi: 'Ấn phẩm' },
+    contact: { en: 'Contact', vi: 'Liên hệ' },
+  },
+  downloadCv: { en: 'Download CV', vi: 'Tải CV' },
+  openToWork: {
+    en: 'Open to Designer & design collaborator roles',
+    vi: 'Sẵn sàng cho vị trí Designer / Cộng tác viên thiết kế',
+  },
+  heroKicker: { en: 'Graphic Designer', vi: 'Graphic Designer' },
+  heroBy: { en: 'by', vi: 'bởi' },
+  heroTagline: {
+    en: 'Editorial layout · Newsletters · Event & social media visuals · Web & UI',
+    vi: 'Dàn trang ấn phẩm · Bản tin · Hình ảnh sự kiện & mạng xã hội · Web & UI',
+  },
+  marquee: ['BUI BINH DUONG', '2026', 'DESIGN PORTFOLIO', 'GRAPHIC DESIGNER'],
+  aboutTitle: { en: 'About me', vi: 'Về tôi' },
+  contactTitle: { en: 'Contact', vi: 'Liên hệ' },
+  educationTitle: { en: 'Education', vi: 'Học vấn' },
+  techTitle: { en: 'Design tools', vi: 'Công cụ thiết kế' },
+  languagesTitle: { en: 'Languages', vi: 'Ngôn ngữ' },
+  interestsTitle: { en: 'Interests', vi: 'Sở thích' },
+  leadershipTitle: { en: 'Also a developer', vi: 'Nền tảng lập trình' },
+  devPortfolioCta: { en: 'See my developer portfolio', vi: 'Xem portfolio lập trình' },
+  experienceBand: { en: 'Experience', vi: 'Kinh nghiệm' },
+  projectsBand: { en: 'Selected works', vi: 'Ấn phẩm' },
+  projectsKicker: { en: 'Works', vi: 'Ấn phẩm' },
+  role: { en: 'Role', vi: 'Vai trò' },
+  client: { en: 'For', vi: 'Đơn vị' },
+  when: { en: 'Year', vi: 'Thời gian' },
+  visitSite: { en: 'Visit website', vi: 'Xem website' },
+  imageSoon: { en: 'Image coming soon', vi: 'Ảnh sẽ được bổ sung' },
+  contactBandTop: { en: "Let's create", vi: 'Cùng tạo' },
+  contactBandBottom: { en: 'something', vi: 'ấn phẩm' },
+  contactText: {
+    en: "I'm looking for a designer or design collaborator role — editorial layouts, newsletters, event and social media visuals. If my work fits your team, I'd love to talk.",
+    vi: 'Tôi đang tìm vị trí Designer hoặc Cộng tác viên thiết kế — dàn trang ấn phẩm, bản tin, hình ảnh sự kiện và mạng xã hội. Nếu các ấn phẩm của tôi phù hợp với đội ngũ của bạn, rất mong được trao đổi.',
+  },
+  sayHello: { en: 'Send me an email', vi: 'Gửi email cho tôi' },
+  emailVia: { en: 'Write to me with', vi: 'Gửi email bằng' },
+  emailApp: { en: 'Mail app on this device', vi: 'Ứng dụng email trên máy' },
+  emailCopy: { en: 'Copy', vi: 'Sao chép' },
+  emailCopied: { en: 'Email address copied', vi: 'Đã sao chép địa chỉ email' },
+  emailSubject: { en: 'Design opportunity for Bui Binh Duong', vi: 'Cơ hội hợp tác thiết kế với Bùi Bình Dương' },
+  rights: { en: 'Designed & built by me with React + Vite', vi: 'Tự thiết kế & lập trình bằng React + Vite' },
+  backToTop: { en: 'Back to top', vi: 'Lên đầu trang' },
+}
+
+export const about = {
+  text: {
+    en: "I'm Bui Binh Duong, a graphic designer in Hanoi. Since 2022 I have been a design collaborator for the Communications Department of Foreign Trade University (FTU), laying out its recurring internal newsletter and, more recently, the bilingual FTU E-Newsletter. Before that I led communications for the IT Club at Thang Long University, designing posters and social media visuals for its events.",
+    vi: 'Tôi là Bùi Bình Dương — designer đồ họa tại Hà Nội. Từ 2022, tôi là cộng tác viên thiết kế cho Phòng Truyền thông Trường ĐH Ngoại thương (FTU), dàn trang bản tin nội bộ định kỳ và gần đây là Bản tin đối ngoại song ngữ FTU E-Newsletter. Trước đó, tôi phụ trách truyền thông cho CLB Tin học ĐH Thăng Long, thiết kế poster và hình ảnh mạng xã hội cho các sự kiện của CLB.',
+  },
+  points: [
+    {
+      label: { en: 'Strengths', vi: 'Điểm mạnh' },
+      text: {
+        en: 'Keeping one visual system consistent across recurring issues, and turning raw Word documents and photos into finished layouts on deadline. With an IT degree, I can also take a design all the way to HTML email or a website.',
+        vi: 'Giữ một hệ thống hình ảnh nhất quán qua nhiều số phát hành, biến file Word và ảnh thô thành ấn phẩm hoàn chỉnh đúng hạn. Có nền tảng IT nên tôi đưa được thiết kế thành email HTML hoặc website.',
+      },
+    },
+    {
+      label: { en: 'Improving', vi: 'Đang cải thiện' },
+      text: {
+        en: 'My design training is mostly hands-on, so I am studying typography, grids and colour theory more formally and expanding into brand identity work.',
+        vi: 'Kỹ năng thiết kế chủ yếu học qua thực tế, nên tôi đang học bài bản hơn về typography, lưới dàn trang, lý thuyết màu và mở rộng sang thiết kế nhận diện thương hiệu.',
+      },
+    },
+    {
+      label: { en: 'Goal', vi: 'Mục tiêu' },
+      text: {
+        en: 'Grow as a designer in a creative team, bridging design and development.',
+        vi: 'Phát triển thành designer trong một đội ngũ sáng tạo, làm cầu nối giữa thiết kế và lập trình.',
+      },
+    },
+  ],
+  stats: [
+    { value: '4+', unit: { en: 'yrs', vi: 'năm' }, label: { en: 'Designing since 2022', vi: 'Thiết kế từ 2022' } },
+    { value: '2', unit: '', label: { en: 'FTU newsletter series', vi: 'Dòng bản tin FTU' } },
+    { value: 'EN', unit: '/VI', label: { en: 'Bilingual layouts', vi: 'Dàn trang song ngữ' } },
+    { value: '4', unit: '', label: { en: 'Featured works', vi: 'Ấn phẩm tiêu biểu' } },
+  ],
+}
+
+export const education = {
+  degree: { en: 'Bachelor of Science in Information Technology', vi: 'Cử nhân Công nghệ Thông tin' },
+  school: { en: 'Thang Long University, Hanoi', vi: 'Đại học Thăng Long, Hà Nội' },
+  graduated: { en: 'Graduated Feb 2026 — Distinction', vi: 'Tốt nghiệp 02/2026 — loại Giỏi' },
+  gpa: { en: 'GPA 8.6/10 · Merit Scholarship for Excellent Academic Performance', vi: 'GPA 8.6/10 · Học bổng Khuyến khích học tập loại Xuất sắc' },
+  coursework: [
+    { en: 'Web Development', vi: 'Phát triển Web' },
+    { en: 'Software Development', vi: 'Phát triển phần mềm' },
+    { en: 'Object-oriented Programming', vi: 'Lập trình hướng đối tượng' },
+  ],
+}
+
+// Tool logos: original-colour SVGs from Devicon (MIT, see src/assets/tech/LICENSE-devicon.txt).
+export const techTiles = [
+  { name: 'Illustrator', icon: illustratorIcon },
+  { name: 'Photoshop', icon: photoshopIcon },
+  { name: 'Figma', icon: figmaIcon },
+  { name: 'Canva', icon: canvaIcon },
+  { name: 'WordPress', icon: wordpressIcon },
+  { name: 'HTML5', icon: htmlIcon },
+  { name: 'CSS3', icon: cssIcon },
+]
+
+export const skillGroups = [
+  {
+    title: { en: 'Editorial & print', vi: 'Ấn phẩm & dàn trang' },
+    items: ['Layout & grids', 'Typography', 'Newsletter design', 'Photo collage', 'Colour themes'],
+  },
+  {
+    title: { en: 'Events & social media', vi: 'Sự kiện & mạng xã hội' },
+    items: ['Posters', 'Banners', 'Social media visuals', 'Content calendar'],
+  },
+  {
+    title: { en: 'Email & web', vi: 'Email & web' },
+    items: ['Mailchimp', 'HTML email', 'WordPress', 'HTML / CSS', 'Figma → code'],
+  },
+  {
+    title: { en: 'Tools', vi: 'Công cụ' },
+    items: ['Adobe Illustrator', 'Adobe Photoshop', 'Figma', 'Canva', 'Mailchimp', 'WordPress'],
+  },
+]
+
+export const languages = [
+  { name: { en: 'Vietnamese', vi: 'Tiếng Việt' }, level: { en: 'Native', vi: 'Bản ngữ' } },
+  { name: { en: 'English', vi: 'Tiếng Anh' }, level: { en: 'Fluent', vi: 'Thành thạo' } },
+  { name: 'TOEIC (L&R)', level: { en: 'In progress', vi: 'Đang ôn thi' } },
+]
+
+export const interests = [
+  { en: 'Graphic design', vi: 'Thiết kế đồ họa' },
+  { en: 'Typography', vi: 'Typography' },
+  { en: 'AI tools', vi: 'Công cụ AI' },
+  { en: 'New frameworks', vi: 'Framework mới' },
+  { en: 'Sports', vi: 'Thể thao' },
+]
+
+// Shown under "Also a developer": the IT side of the profile, with a link to the developer portfolio.
+export const leadership = [
+  {
+    when: '2024 – 2026',
+    title: { en: 'Software Developer', vi: 'Lập trình viên' },
+    org: { en: 'Prostech · Rozitek', vi: 'Prostech · Rozitek' },
+    note: {
+      en: 'React, Python, Node.js and SQL on real projects — so I design with how things are built in mind.',
+      vi: 'React, Python, Node.js và SQL trên dự án thực tế — nên khi thiết kế tôi luôn tính đến cách sản phẩm được dựng.',
+    },
+  },
+]
+
+export const experience = [
+  {
+    when: { en: '2022 – Present', vi: '2022 – nay' },
+    company: { en: 'Foreign Trade University (FTU) — Communications Department', vi: 'Trường ĐH Ngoại thương (FTU) — Phòng Truyền thông' },
+    role: { en: 'Design Collaborator', vi: 'Cộng tác viên thiết kế' },
+    place: { en: 'Hanoi, Vietnam', vi: 'Hà Nội' },
+    points: [
+      {
+        en: 'Lay out the recurring **internal newsletter** in **Adobe Illustrator** — table of contents, section covers, article pages and call-to-action buttons — giving each issue its own **colour theme and floral motif**.',
+        vi: 'Dàn trang **bản tin nội bộ** định kỳ bằng **Adobe Illustrator** — mục lục, trang bìa chuyên mục, trang bài viết và nút kêu gọi hành động — mỗi số một **tông màu và họa tiết hoa** riêng.',
+      },
+      {
+        en: 'Design the bilingual (EN/VI) **FTU E-Newsletter** for partners: banners, photo collages and section graphics, assembled and sent with **Mailchimp**.',
+        vi: 'Thiết kế **Bản tin đối ngoại FTU E-Newsletter** song ngữ Anh – Việt gửi đối tác: banner, ảnh ghép và đồ họa từng mục, dựng và gửi bằng **Mailchimp**.',
+      },
+      {
+        en: 'Turn raw Word documents and photos from the department into **finished, on-brand layouts** on a recurring deadline.',
+        vi: 'Chuyển file Word và ảnh thô từ phòng thành **ấn phẩm hoàn chỉnh, đúng nhận diện** theo lịch phát hành định kỳ.',
+      },
+    ],
+    tags: ['Illustrator', 'Photoshop', 'Canva', 'Mailchimp'],
+  },
+  {
+    when: '2022 – 2025',
+    company: { en: 'IT Club (TLIT) — Thang Long University', vi: 'CLB Tin học (TLIT) — ĐH Thăng Long' },
+    role: { en: 'Head of Communications', vi: 'Trưởng ban Truyền thông' },
+    place: { en: 'Hanoi, Vietnam', vi: 'Hà Nội' },
+    points: [
+      {
+        en: 'Designed **posters, banners and promotional materials** for club events — **Chao Khoa** orientation and the **TFI (Tools For Idea)** competition — with Illustrator and Photoshop.',
+        vi: 'Thiết kế **poster, banner và ấn phẩm quảng bá** cho sự kiện của CLB — **Chào Khóa** và cuộc thi **TFI (Tools For Idea)** — bằng Illustrator và Photoshop.',
+      },
+      {
+        en: "Managed the club's **social media page** and **content calendar**.",
+        vi: 'Quản lý **fanpage** và **lịch nội dung** của CLB.',
+      },
+      {
+        en: 'Member (2022) → Head of Communications (2023) → Vice President (2024); organised and took part in club events.',
+        vi: 'Thành viên (2022) → Trưởng ban Truyền thông (2023) → Phó Chủ nhiệm (2024); tổ chức và tham gia các sự kiện của CLB.',
+      },
+    ],
+    tags: ['Illustrator', 'Photoshop', 'Social media'],
+  },
+  {
+    when: { en: 'Mar 2024 – Jan 2026', vi: '03/2024 – 01/2026' },
+    company: 'Prostech Vietnam Technology Co., Ltd',
+    role: { en: 'IT Support · Website', vi: 'IT Support · Website' },
+    place: { en: 'Hanoi, Vietnam', vi: 'Hà Nội' },
+    points: [
+      {
+        en: 'Customised the **UI/UX** of the company website **prostech.vn** on WordPress with HTML, CSS and JavaScript to improve page speed and user experience.',
+        vi: 'Tùy biến **UI/UX** website công ty **prostech.vn** trên WordPress bằng HTML, CSS, JavaScript để cải thiện tốc độ tải trang và trải nghiệm người dùng.',
+      },
+      {
+        en: 'Supported the marketing team by automating lead syncing and bulk product uploads — cutting manual data entry by an estimated **70%**.',
+        vi: 'Hỗ trợ đội Marketing: tự động đồng bộ lead và đăng sản phẩm hàng loạt — giảm khoảng **70%** thời gian nhập liệu thủ công.',
+      },
+    ],
+    tags: ['WordPress', 'HTML', 'CSS', 'UI/UX'],
+  },
+]
+
+// Each work shows a gallery. A shot without `src` renders as a placeholder until the image is added:
+// put the file in src/assets/works/, import it at the top of this file and set `src`, `w`, `h`.
+export const projects = [
+  {
+    id: 'ftu-internal',
+    category: { en: 'Editorial · Newsletter', vi: 'Ấn phẩm · Bản tin' },
+    title: { en: 'FTU Internal Newsletter', vi: 'Bản tin nội bộ FTU' },
+    role: { en: 'Layout & visual design', vi: 'Dàn trang & thiết kế hình ảnh' },
+    client: { en: 'Foreign Trade University', vi: 'Trường ĐH Ngoại thương' },
+    when: { en: '2022 – Present', vi: '2022 – nay' },
+    summary: {
+      en: "A recurring newsletter for FTU staff. Each issue opens with a table of contents and runs through section covers, article pages and a thank-you page, all on one long vertical canvas.",
+      vi: 'Bản tin định kỳ dành cho cán bộ FTU. Mỗi số mở đầu bằng trang mục lục, tiếp đến trang bìa chuyên mục, các trang bài viết và trang cảm ơn, dàn trên một khổ dọc liền mạch.',
+    },
+    points: [
+      {
+        en: 'Every issue gets its own flower theme and colour palette, inside a fixed grid and type system.',
+        vi: 'Mỗi số một chủ đề hoa và bảng màu riêng, trên cùng một hệ lưới và typography cố định.',
+      },
+      {
+        en: 'Handwritten-style banners, numbered section badges and “Read more” buttons that link to the full articles.',
+        vi: 'Banner chữ viết tay, huy hiệu đánh số chuyên mục và nút “Xem chi tiết” dẫn tới bài viết đầy đủ.',
+      },
+    ],
+    tools: ['Illustrator', 'Photoshop'],
+    shots: [
+      { caption: { en: 'Table of contents', vi: 'Trang mục lục' } },
+      { caption: { en: 'Section cover', vi: 'Trang bìa chuyên mục' } },
+      { caption: { en: 'Article page', vi: 'Trang bài viết' } },
+    ],
+  },
+  {
+    id: 'ftu-enews',
+    category: { en: 'Email · Bilingual newsletter', vi: 'Email · Bản tin song ngữ' },
+    title: { en: 'FTU E-Newsletter', vi: 'Bản tin đối ngoại FTU' },
+    role: { en: 'Design & email build', vi: 'Thiết kế & dựng email' },
+    client: { en: 'Foreign Trade University', vi: 'Trường ĐH Ngoại thương' },
+    when: '2026',
+    summary: {
+      en: "FTU's newsletter for international and business partners: one email carrying the full English edition followed by the Vietnamese one.",
+      vi: 'Bản tin gửi đối tác quốc tế và doanh nghiệp của FTU: một email chứa trọn bản tiếng Anh rồi đến bản tiếng Việt.',
+    },
+    points: [
+      {
+        en: 'Issue banners, photo collages for each section and a contact card, each issue in its own colour theme.',
+        vi: 'Banner từng số, ảnh ghép cho từng mục và thẻ liên hệ, mỗi số một tông màu riêng.',
+      },
+      {
+        en: 'Built in Mailchimp on a 612 px content column, so it reads well in every mail client.',
+        vi: 'Dựng trên Mailchimp với cột nội dung 612 px để hiển thị tốt trên mọi trình đọc email.',
+      },
+    ],
+    tools: ['Illustrator', 'Canva', 'Mailchimp', 'HTML email'],
+    shots: [
+      { caption: { en: 'Issue banner', vi: 'Banner số phát hành' } },
+      { caption: { en: 'Highlights section', vi: 'Mục Tin nổi bật' } },
+      { caption: { en: 'Photo collage', vi: 'Ảnh ghép' } },
+    ],
+  },
+  {
+    id: 'tlit',
+    category: { en: 'Events · Social media', vi: 'Sự kiện · Mạng xã hội' },
+    title: { en: 'TLIT IT Club Media', vi: 'Truyền thông CLB TLIT' },
+    role: { en: 'Head of Communications', vi: 'Trưởng ban Truyền thông' },
+    client: { en: 'IT Club, Thang Long University', vi: 'CLB Tin học, ĐH Thăng Long' },
+    when: '2022 – 2025',
+    summary: {
+      en: "Visual identity for the club's events and its social media page: posters, banners, cover images and post graphics.",
+      vi: 'Hình ảnh cho các sự kiện và fanpage của CLB: poster, banner, ảnh bìa và ảnh bài đăng.',
+    },
+    points: [
+      {
+        en: 'Campaigns for Chao Khoa orientation and the TFI (Tools For Idea) competition.',
+        vi: 'Chiến dịch truyền thông cho Chào Khóa và cuộc thi TFI (Tools For Idea).',
+      },
+      {
+        en: 'Planned the content calendar and kept a consistent look across the page.',
+        vi: 'Lên lịch nội dung và giữ hình ảnh nhất quán trên toàn fanpage.',
+      },
+    ],
+    tools: ['Illustrator', 'Photoshop'],
+    shots: [
+      { caption: { en: 'Event poster', vi: 'Poster sự kiện' } },
+      { caption: { en: 'TFI competition', vi: 'Cuộc thi TFI' } },
+      { caption: { en: 'Social media post', vi: 'Bài đăng fanpage' } },
+    ],
+  },
+  {
+    id: 'web',
+    category: { en: 'Web · UI', vi: 'Web · UI' },
+    title: { en: 'Web & UI Design', vi: 'Thiết kế Web & UI' },
+    role: { en: 'UI/UX & front-end', vi: 'UI/UX & front-end' },
+    client: { en: 'Prostech · personal projects', vi: 'Prostech · dự án cá nhân' },
+    when: '2024 – 2026',
+    summary: {
+      en: 'Interfaces I designed and then built myself: the prostech.vn company website and the two portfolio sites, this one included.',
+      vi: 'Những giao diện tôi tự thiết kế rồi tự dựng: website công ty prostech.vn và hai trang portfolio, gồm cả trang này.',
+    },
+    points: [
+      {
+        en: 'prostech.vn: customised WordPress UI/UX for faster pages and clearer product browsing.',
+        vi: 'prostech.vn: tùy biến UI/UX WordPress để trang tải nhanh hơn và xem sản phẩm rõ ràng hơn.',
+      },
+      {
+        en: 'Portfolio sites: bilingual, responsive layouts with a shared type and colour system.',
+        vi: 'Trang portfolio: bố cục song ngữ, responsive, dùng chung hệ typography và màu sắc.',
+      },
+    ],
+    tools: ['Figma', 'WordPress', 'HTML / CSS', 'React'],
+    link: 'https://portfolio.duong-bui.workers.dev',
+    shots: [
+      { caption: { en: 'prostech.vn — home page', vi: 'prostech.vn — trang chủ' } },
+      { caption: { en: 'prostech.vn — product page', vi: 'prostech.vn — trang sản phẩm' } },
+      { caption: { en: 'Developer portfolio', vi: 'Portfolio lập trình' } },
+    ],
+  },
+]
