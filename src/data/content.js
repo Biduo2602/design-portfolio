@@ -2,6 +2,8 @@ import illustratorIcon from '../assets/tech/illustrator.svg'
 import photoshopIcon from '../assets/tech/photoshop.svg'
 import figmaIcon from '../assets/tech/figma.svg'
 import canvaIcon from '../assets/tech/canva.svg'
+import mailchimpIcon from '../assets/tech/mailchimp.svg'
+import mailjetIcon from '../assets/tech/mailjet.svg'
 import wordpressIcon from '../assets/tech/wordpress.svg'
 import htmlIcon from '../assets/tech/html5.svg'
 import cssIcon from '../assets/tech/css3.svg'
@@ -177,12 +179,16 @@ export const education = {
   ],
 }
 
-// Tool logos: original-colour SVGs from Devicon (MIT, see src/assets/tech/LICENSE-devicon.txt).
+// Tool logos: original-colour SVGs from Devicon (MIT, see src/assets/tech/LICENSE-devicon.txt);
+// Mailchimp mark from Simple Icons (CC0) on the brand yellow, Mailjet mark from mailjet.com's own logo.
+// The brand marks remain trademarks of their owners.
 export const techTiles = [
   { name: 'Illustrator', icon: illustratorIcon },
   { name: 'Photoshop', icon: photoshopIcon },
   { name: 'Figma', icon: figmaIcon },
   { name: 'Canva', icon: canvaIcon },
+  { name: 'Mailchimp', icon: mailchimpIcon },
+  { name: 'Mailjet', icon: mailjetIcon },
   { name: 'WordPress', icon: wordpressIcon },
   { name: 'HTML5', icon: htmlIcon },
   { name: 'CSS3', icon: cssIcon },
@@ -203,7 +209,7 @@ export const skillGroups = [
   },
   {
     title: { en: 'Tools', vi: 'Công cụ' },
-    items: ['Adobe Illustrator', 'Adobe Photoshop', 'Figma', 'Canva', 'Mailchimp', 'WordPress'],
+    items: ['Adobe Illustrator', 'Adobe Photoshop', 'Figma', 'Canva', 'Mailchimp', 'Mailjet', 'WordPress'],
   },
 ]
 
