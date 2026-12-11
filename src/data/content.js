@@ -14,6 +14,16 @@ import ftuNo41Toc from '../assets/works/ftu-no41-hoian-toc.webp'
 import ftuNo41Full from '../assets/works/ftu-no41-hoian-full.jpg'
 import ftuNo35Toc from '../assets/works/ftu-no35-youth-toc.webp'
 import ftuNo35Full from '../assets/works/ftu-no35-youth-full.jpg'
+import enewsCovers from '../assets/works/enews-covers.webp'
+import enews03Thumb from '../assets/works/enews-03-thumb.webp'
+import enews03Full from '../assets/works/enews-03-full.jpg'
+import enews02Thumb from '../assets/works/enews-02-thumb.webp'
+import enews02Full from '../assets/works/enews-02-full.jpg'
+import enews01Thumb from '../assets/works/enews-01-thumb.webp'
+import enews01Full from '../assets/works/enews-01-full.jpg'
+import alumniThumb from '../assets/works/alumni-thumb.webp'
+import alumni03Full from '../assets/works/alumni-03-full.jpg'
+import alumni05Full from '../assets/works/alumni-05-full.jpg'
 import tlitPosters from '../assets/works/tlit-posters.webp'
 import tlitMajors from '../assets/works/tlit-majors.webp'
 import tlitVuon from '../assets/works/tlit-vuon.webp'
@@ -316,24 +326,37 @@ export const projects = [
     client: { en: 'Foreign Trade University', vi: 'Trường ĐH Ngoại thương' },
     when: '2026',
     summary: {
-      en: "FTU's newsletter for international and business partners: one email carrying the full English edition followed by the Vietnamese one.",
-      vi: 'Bản tin gửi đối tác quốc tế và doanh nghiệp của FTU: một email chứa trọn bản tiếng Anh rồi đến bản tiếng Việt.',
+      en: "FTU's email newsletters for external audiences: the bilingual E-Newsletter for international and business partners (the full English edition followed by the Vietnamese one), and the “FTU 101” newsletter for alumni.",
+      vi: 'Các bản tin email đối ngoại của FTU: E-Newsletter song ngữ gửi đối tác quốc tế và doanh nghiệp (trọn bản tiếng Anh rồi đến bản tiếng Việt), và bản tin cựu sinh viên “FTU 101”.',
     },
     points: [
       {
-        en: 'Issue banners, photo collages for each section and a contact card, each issue in its own colour theme.',
-        vi: 'Banner từng số, ảnh ghép cho từng mục và thẻ liên hệ, mỗi số một tông màu riêng.',
+        en: 'Each issue has its own theme and colour palette, carried from the banner through headings, dividers and buttons: red for Issue 01, blue hydrangea for 02, white daisy and lavender for 03.',
+        vi: 'Mỗi số một chủ đề và bảng màu riêng, đi xuyên suốt từ banner tới tiêu đề, gạch ngăn và nút: đỏ cho số 01, cẩm tú cầu xanh cho số 02, cúc trắng – tím lavender cho số 03.',
       },
       {
-        en: 'Built in Mailchimp on a 612 px content column, so it reads well in every mail client.',
-        vi: 'Dựng trên Mailchimp với cột nội dung 612 px để hiển thị tốt trên mọi trình đọc email.',
+        en: 'Banners and section photo collages designed in Illustrator and Canva, then built in Mailchimp on a 612 px column (the alumni issue #5 in Mailjet), so the layout holds up in every mail client.',
+        vi: 'Banner và ảnh ghép từng mục thiết kế trên Illustrator và Canva, rồi dựng trong Mailchimp với cột 612 px (bản tin cựu sinh viên số 5 dựng trên Mailjet) để bố cục giữ nguyên trên mọi trình đọc email.',
+      },
+      {
+        en: 'Five issues from 2026: E-Newsletter 01–03 and alumni newsletters #3 and #5. Click any page to scroll through the whole email.',
+        vi: 'Năm số trong năm 2026: E-Newsletter số 01–03 và bản tin cựu sinh viên số 3, số 5. Bấm vào từng trang để cuộn xem toàn bộ email.',
       },
     ],
-    tools: ['Illustrator', 'Canva', 'Mailchimp', 'HTML email'],
+    tools: ['Illustrator', 'Canva', 'Mailchimp', 'Mailjet'],
     shots: [
-      { caption: { en: 'Issue banner', vi: 'Banner số phát hành' } },
-      { caption: { en: 'Highlights section', vi: 'Mục Tin nổi bật' } },
-      { caption: { en: 'Photo collage', vi: 'Ảnh ghép' } },
+      { src: enewsCovers, w: 1600, h: 664, ratio: '1600 / 664', caption: { en: 'Five issue banners, 2026', vi: 'Banner 5 số bản tin, 2026' } },
+      { src: enews03Thumb, w: 960, h: 720, full: enews03Full, fw: 640, fh: 24238, caption: { en: 'E-Newsletter Issue 03 — daisy & lavender', vi: 'E-Newsletter số 03 — cúc trắng & lavender' } },
+      { src: enews02Thumb, w: 960, h: 720, full: enews02Full, fw: 640, fh: 16527, caption: { en: 'E-Newsletter Issue 02 — blue hydrangea', vi: 'E-Newsletter số 02 — cẩm tú cầu xanh' } },
+      { src: enews01Thumb, w: 960, h: 720, full: enews01Full, fw: 640, fh: 14839, caption: { en: 'Newsletter 2026 / Iss. 01 — FTU red', vi: 'Bản tin 2026 / Số 01 — đỏ FTU' } },
+      {
+        src: alumniThumb, w: 960, h: 720,
+        caption: { en: 'FTU 101 alumni newsletter #3 & #5', vi: 'Bản tin cựu sinh viên FTU 101 số 3 & 5' },
+        items: [
+          { src: alumniThumb, w: 960, h: 720, full: alumni03Full, fw: 640, fh: 12264, caption: { en: 'FTU 101 alumni newsletter #3', vi: 'Bản tin cựu sinh viên FTU 101 số 3' } },
+          { src: alumniThumb, w: 960, h: 720, full: alumni05Full, fw: 640, fh: 8860, caption: { en: 'FTU 101 alumni newsletter #5 (Mailjet)', vi: 'Bản tin cựu sinh viên FTU 101 số 5 (Mailjet)' } },
+        ],
+      },
     ],
   },
   {
