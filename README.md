@@ -4,6 +4,8 @@ Design portfolio of **Bui Binh Duong**, graphic designer (Hanoi, Vietnam): edito
 event and social media visuals, web and UI. Companion to the
 [developer portfolio](https://portfolio.duong-bui.workers.dev) — same layout system, design-focused content.
 
+**Live:** https://design-portfolio.duong-bui.workers.dev
+
 Bilingual (English / Tiếng Việt, `?lang=vi`), responsive, built as a static React app for Cloudflare Workers.
 
 ## Adding design work
