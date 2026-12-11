@@ -5,6 +5,15 @@ import canvaIcon from '../assets/tech/canva.svg'
 import wordpressIcon from '../assets/tech/wordpress.svg'
 import htmlIcon from '../assets/tech/html5.svg'
 import cssIcon from '../assets/tech/css3.svg'
+import ftuCovers from '../assets/works/ftu-covers.webp'
+import ftuNo6Toc from '../assets/works/ftu-no6-autumn-toc.webp'
+import ftuNo6Full from '../assets/works/ftu-no6-autumn-full.jpg'
+import ftuNo36Toc from '../assets/works/ftu-no36-doves-toc.webp'
+import ftuNo36Full from '../assets/works/ftu-no36-doves-full.jpg'
+import ftuNo41Toc from '../assets/works/ftu-no41-hoian-toc.webp'
+import ftuNo41Full from '../assets/works/ftu-no41-hoian-full.jpg'
+import ftuNo35Toc from '../assets/works/ftu-no35-youth-toc.webp'
+import ftuNo35Full from '../assets/works/ftu-no35-youth-full.jpg'
 
 // All portfolio content lives here, so updating the CV never touches the components.
 // A value is either a plain string (same in every language) or { en, vi }.
@@ -194,8 +203,8 @@ export const experience = [
     place: { en: 'Hanoi, Vietnam', vi: 'Hà Nội' },
     points: [
       {
-        en: 'Lay out the recurring **internal newsletter** in **Adobe Illustrator** — table of contents, section covers, article pages and call-to-action buttons — giving each issue its own **colour theme and floral motif**.',
-        vi: 'Dàn trang **bản tin nội bộ** định kỳ bằng **Adobe Illustrator** — mục lục, trang bìa chuyên mục, trang bài viết và nút kêu gọi hành động — mỗi số một **tông màu và họa tiết hoa** riêng.',
+        en: 'Lay out the recurring **internal newsletter** in **Adobe Illustrator** — table of contents, section covers, article pages and call-to-action buttons — giving each issue its own **theme, colours and motif**.',
+        vi: 'Dàn trang **bản tin nội bộ** định kỳ bằng **Adobe Illustrator** — mục lục, trang bìa chuyên mục, trang bài viết và nút kêu gọi hành động — mỗi số một **chủ đề, tông màu và họa tiết** riêng.',
       },
       {
         en: 'Design the bilingual (EN/VI) **FTU E-Newsletter** for partners: banners, photo collages and section graphics, assembled and sent with **Mailchimp**.',
@@ -259,24 +268,30 @@ export const projects = [
     client: { en: 'Foreign Trade University', vi: 'Trường ĐH Ngoại thương' },
     when: { en: '2022 – Present', vi: '2022 – nay' },
     summary: {
-      en: "A recurring newsletter for FTU staff. Each issue opens with a table of contents and runs through section covers, article pages and a thank-you page, all on one long vertical canvas.",
-      vi: 'Bản tin định kỳ dành cho cán bộ FTU. Mỗi số mở đầu bằng trang mục lục, tiếp đến trang bìa chuyên mục, các trang bài viết và trang cảm ơn, dàn trên một khổ dọc liền mạch.',
+      en: 'The weekly newsletter for FTU staff, sent by email. Each issue is one long vertical layout: cover, table of contents, numbered sections, a block per news story and a thank-you page.',
+      vi: 'Bản tin hằng tuần gửi cán bộ FTU qua email. Mỗi số là một khổ dọc liền mạch: bìa, mục lục, các phần đánh số, mỗi tin một khối và trang cảm ơn.',
     },
     points: [
       {
-        en: 'Every issue gets its own flower theme and colour palette, inside a fixed grid and type system.',
-        vi: 'Mỗi số một chủ đề hoa và bảng màu riêng, trên cùng một hệ lưới và typography cố định.',
+        en: 'Every issue gets its own theme, picked for the season or the week’s main event: autumn leaves, Hoi An lanterns, doves and blue flowers, the Youth Union congress.',
+        vi: 'Mỗi số một chủ đề riêng theo mùa hoặc sự kiện chính trong tuần: lá thu, đèn lồng Hội An, bồ câu và hoa xanh, Đại hội Đoàn.',
       },
       {
-        en: 'Handwritten-style banners, numbered section badges and “Read more” buttons that link to the full articles.',
-        vi: 'Banner chữ viết tay, huy hiệu đánh số chuyên mục và nút “Xem chi tiết” dẫn tới bài viết đầy đủ.',
+        en: 'Designed in Illustrator, then sliced into Mailchimp image blocks: every “Read more” button links to the full story on ftu.edu.vn.',
+        vi: 'Thiết kế trên Illustrator rồi cắt thành các khối ảnh trong Mailchimp: mỗi nút “Xem chi tiết” dẫn tới bài viết đầy đủ trên ftu.edu.vn.',
+      },
+      {
+        en: 'Shown here: four issues from 2022. Click a page to read the whole email.',
+        vi: 'Trên đây là 4 số năm 2022. Bấm vào trang để xem toàn bộ email.',
       },
     ],
-    tools: ['Illustrator', 'Photoshop'],
+    tools: ['Illustrator', 'Photoshop', 'Mailchimp'],
     shots: [
-      { caption: { en: 'Table of contents', vi: 'Trang mục lục' } },
-      { caption: { en: 'Section cover', vi: 'Trang bìa chuyên mục' } },
-      { caption: { en: 'Article page', vi: 'Trang bài viết' } },
+      { src: ftuCovers, w: 1600, h: 1000, caption: { en: 'Four issues, four themes', vi: '4 số, 4 chủ đề' } },
+      { src: ftuNo6Toc, w: 960, h: 720, full: ftuNo6Full, fw: 640, fh: 16547, caption: { en: 'No. VI · Autumn', vi: 'Số VI · Mùa thu' } },
+      { src: ftuNo36Toc, w: 960, h: 720, full: ftuNo36Full, fw: 640, fh: 11913, caption: { en: 'No. XXXVI · Doves & blue flowers', vi: 'Số XXXVI · Bồ câu & hoa xanh' } },
+      { src: ftuNo41Toc, w: 960, h: 720, full: ftuNo41Full, fw: 640, fh: 7823, caption: { en: 'No. XXXXI · Hoi An lanterns', vi: 'Số XXXXI · Đèn lồng Hội An' } },
+      { src: ftuNo35Toc, w: 960, h: 720, full: ftuNo35Full, fw: 640, fh: 11354, caption: { en: 'No. XXXV · Youth Union congress', vi: 'Số XXXV · Đại hội Đoàn' } },
     ],
   },
   {

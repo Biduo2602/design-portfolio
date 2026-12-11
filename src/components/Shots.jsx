@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { useLang } from '../i18n.jsx'
 import { ui } from '../data/content.js'
 
@@ -8,6 +8,7 @@ export default function Shots({ shots }) {
   const { t } = useLang()
   const real = shots.filter((s) => s.src)
   const [index, setIndex] = useState(null)
+  const boxRef = useRef(null)
   const close = useCallback(() => setIndex(null), [])
   const step = useCallback((d) => setIndex((i) => (i + d + real.length) % real.length), [real.length])
 
@@ -26,7 +27,14 @@ export default function Shots({ shots }) {
     }
   }, [index, close, step])
 
+  // Each image starts at its top when browsing a long page.
+  useEffect(() => {
+    if (boxRef.current) boxRef.current.scrollTop = 0
+  }, [index])
+
   const current = index === null ? null : real[index]
+  // Long pages (a whole newsletter email) open full width and scroll, instead of shrinking to the screen height.
+  const tall = current && (current.fh || current.h) / (current.fw || current.w) > 1.6
 
   return (
     <>
@@ -59,9 +67,22 @@ export default function Shots({ shots }) {
       </div>
 
       {current && (
-        <div className="lightbox" role="dialog" aria-modal="true" aria-label={t(current.caption)} onClick={close}>
+        <div
+          ref={boxRef}
+          className={`lightbox${tall ? ' lightbox--tall' : ''}`}
+          role="dialog"
+          aria-modal="true"
+          aria-label={t(current.caption)}
+          onClick={close}
+        >
           <figure onClick={(e) => e.stopPropagation()}>
-            <img src={current.src} alt={t(current.caption)} />
+            <img
+              key={current.full || current.src}
+              src={current.full || current.src}
+              alt={t(current.caption)}
+              width={current.fw || current.w}
+              height={current.fh || current.h}
+            />
             <figcaption>
               <span>
                 {index + 1}/{real.length} · {t(current.caption)}
