@@ -14,6 +14,20 @@ import ftuNo41Toc from '../assets/works/ftu-no41-hoian-toc.webp'
 import ftuNo41Full from '../assets/works/ftu-no41-hoian-full.jpg'
 import ftuNo35Toc from '../assets/works/ftu-no35-youth-toc.webp'
 import ftuNo35Full from '../assets/works/ftu-no35-youth-full.jpg'
+import tlitPosters from '../assets/works/tlit-posters.webp'
+import tlitMajors from '../assets/works/tlit-majors.webp'
+import tlitVuon from '../assets/works/tlit-vuon.webp'
+import tlitIto from '../assets/works/tlit-ito.webp'
+import tlitNguoc from '../assets/works/tlit-nguoc.webp'
+import tlitPassed from '../assets/works/tlit-passed.webp'
+import tlitCntt from '../assets/works/tlit-cntt.webp'
+import tlitAi from '../assets/works/tlit-ai.webp'
+import tlitKhmt from '../assets/works/tlit-khmt.webp'
+import tlitNoel from '../assets/works/tlit-noel.webp'
+import tlitTet from '../assets/works/tlit-tet.webp'
+import tlitTetCover from '../assets/works/tlit-tet-cover.webp'
+import tlitFbJobfair from '../assets/works/tlit-fb-jobfair.webp'
+import tlitFbIt from '../assets/works/tlit-fb-it.webp'
 
 // All portfolio content lives here, so updating the CV never touches the components.
 // A value is either a plain string (same in every language) or { en, vi }.
@@ -92,8 +106,8 @@ export const ui = {
 
 export const about = {
   text: {
-    en: "I'm Bui Binh Duong, a graphic designer in Hanoi. Since 2022 I have been a design collaborator for the Communications Department of Foreign Trade University (FTU), laying out its recurring internal newsletter and, more recently, the bilingual FTU E-Newsletter. Before that I led communications for the IT Club at Thang Long University, designing posters and social media visuals for its events.",
-    vi: 'Tôi là Bùi Bình Dương — designer đồ họa tại Hà Nội. Từ 2022, tôi là cộng tác viên thiết kế cho Phòng Truyền thông Trường ĐH Ngoại thương (FTU), dàn trang bản tin nội bộ định kỳ và gần đây là Bản tin đối ngoại song ngữ FTU E-Newsletter. Trước đó, tôi phụ trách truyền thông cho CLB Tin học ĐH Thăng Long, thiết kế poster và hình ảnh mạng xã hội cho các sự kiện của CLB.',
+    en: "I'm Bui Binh Duong, a graphic designer in Hanoi. Since 2022 I have been a design collaborator for the Communications Department of Foreign Trade University (FTU), laying out its recurring internal newsletter and, more recently, the bilingual FTU E-Newsletter. Alongside that, I led communications for the IT Club at Thang Long University (TLIT), designing posters and social media visuals for its events.",
+    vi: 'Tôi là Bùi Bình Dương — designer đồ họa tại Hà Nội. Từ 2022, tôi là cộng tác viên thiết kế cho Phòng Truyền thông Trường ĐH Ngoại thương (FTU), dàn trang bản tin nội bộ định kỳ và gần đây là Bản tin đối ngoại song ngữ FTU E-Newsletter. Song song, tôi phụ trách truyền thông cho CLB Công nghệ thông tin ĐH Thăng Long (TLIT), thiết kế poster và hình ảnh mạng xã hội cho các sự kiện của CLB.',
   },
   points: [
     {
@@ -219,7 +233,7 @@ export const experience = [
   },
   {
     when: '2022 – 2025',
-    company: { en: 'IT Club (TLIT) — Thang Long University', vi: 'CLB Tin học (TLIT) — ĐH Thăng Long' },
+    company: { en: 'IT Club (TLIT) — Thang Long University', vi: 'CLB Công nghệ thông tin (TLIT) — ĐH Thăng Long' },
     role: { en: 'Head of Communications', vi: 'Trưởng ban Truyền thông' },
     place: { en: 'Hanoi, Vietnam', vi: 'Hà Nội' },
     points: [
@@ -327,27 +341,52 @@ export const projects = [
     category: { en: 'Events · Social media', vi: 'Sự kiện · Mạng xã hội' },
     title: { en: 'TLIT IT Club Media', vi: 'Truyền thông CLB TLIT' },
     role: { en: 'Head of Communications', vi: 'Trưởng ban Truyền thông' },
-    client: { en: 'IT Club, Thang Long University', vi: 'CLB Tin học, ĐH Thăng Long' },
+    client: { en: 'IT Club, Thang Long University', vi: 'CLB CNTT, ĐH Thăng Long' },
     when: '2022 – 2025',
     summary: {
-      en: "Visual identity for the club's events and its social media page: posters, banners, cover images and post graphics.",
-      vi: 'Hình ảnh cho các sự kiện và fanpage của CLB: poster, banner, ảnh bìa và ảnh bài đăng.',
+      en: "Posters, social media posts and seasonal visuals for the Thang Long University IT Club (TLIT): its events, its fanpage and its yearly welcome programme for new IT students.",
+      vi: 'Poster, bài đăng mạng xã hội và hình ảnh theo mùa cho CLB Công nghệ thông tin ĐH Thăng Long (TLIT): sự kiện, fanpage và chương trình chào tân sinh viên khoa CNTT hằng năm.',
     },
     points: [
       {
-        en: 'Campaigns for Chao Khoa orientation and the TFI (Tools For Idea) competition.',
-        vi: 'Chiến dịch truyền thông cho Chào Khóa và cuộc thi TFI (Tools For Idea).',
+        en: 'Event posters: “ITờ” welcoming K36 (2023), “VƯƠN” welcoming K37 (2024), the club’s 10th birthday and the TLIT Passed exam review sessions.',
+        vi: 'Poster sự kiện: “ITờ” chào K36 (2023), “VƯƠN” chào K37 (2024), sinh nhật CLB lần thứ 10 và buổi ôn thi TLIT Passed.',
       },
       {
-        en: 'Planned the content calendar and kept a consistent look across the page.',
-        vi: 'Lên lịch nội dung và giữ hình ảnh nhất quán trên toàn fanpage.',
+        en: 'Fanpage content: a series introducing the IT majors, Christmas and Lunar New Year 2024 greetings, the Facebook cover, and carousels for the 2023 Job Fair.',
+        vi: 'Nội dung fanpage: series giới thiệu các ngành, thiệp Giáng sinh và Tết Giáp Thìn 2024, ảnh bìa fanpage, bộ ảnh cho Job Fair 2023.',
+      },
+      {
+        en: 'Planned the content calendar and kept the club logo and blue–purple tech look consistent across the page.',
+        vi: 'Lên lịch nội dung, giữ logo CLB và tông xanh – tím công nghệ nhất quán trên toàn fanpage.',
       },
     ],
     tools: ['Illustrator', 'Photoshop'],
     shots: [
-      { caption: { en: 'Event poster', vi: 'Poster sự kiện' } },
-      { caption: { en: 'TFI competition', vi: 'Cuộc thi TFI' } },
-      { caption: { en: 'Social media post', vi: 'Bài đăng fanpage' } },
+      {
+        src: tlitPosters, w: 2000, h: 708, ratio: '2000 / 708',
+        caption: { en: 'Event posters', vi: 'Poster sự kiện' },
+        items: [
+          { src: tlitIto, w: 1131, h: 1600, caption: { en: '“ITờ” — welcoming K36 IT students (2023)', vi: '“ITờ” — chào K36 khoa CNTT (2023)' } },
+          { src: tlitVuon, w: 1131, h: 1600, caption: { en: '“VƯƠN” — welcoming K37 IT students (2024)', vi: '“VƯƠN” — chào K37 khoa CNTT (2024)' } },
+          { src: tlitNguoc, w: 1131, h: 1600, caption: { en: '“Ngược ngược” — the club’s 10th birthday', vi: '“Ngược ngược” — sinh nhật CLB lần thứ 10' } },
+          { src: tlitPassed, w: 1237, h: 1600, caption: { en: 'TLIT Passed — exam review sessions', vi: 'TLIT Passed — buổi ôn thi' } },
+        ],
+      },
+      {
+        src: tlitMajors, w: 2000, h: 690, wide: true, ratio: '2000 / 690',
+        caption: { en: 'IT majors series', vi: 'Series giới thiệu ngành' },
+        items: [
+          { src: tlitCntt, w: 1600, h: 1600, caption: { en: 'Majors series — Information Technology', vi: 'Series ngành — Công nghệ thông tin' } },
+          { src: tlitAi, w: 1600, h: 1600, caption: { en: 'Majors series — Artificial Intelligence', vi: 'Series ngành — Trí tuệ nhân tạo' } },
+          { src: tlitKhmt, w: 1600, h: 1600, caption: { en: 'Majors series — Computer Science', vi: 'Series ngành — Khoa học máy tính' } },
+        ],
+      },
+      { src: tlitNoel, w: 1600, h: 1600, ratio: '1', caption: { en: 'Christmas greeting', vi: 'Thiệp Giáng sinh' } },
+      { src: tlitTet, w: 1600, h: 1600, ratio: '1', caption: { en: 'Lunar New Year 2024', vi: 'Tết Giáp Thìn 2024' } },
+      { src: tlitTetCover, w: 1600, h: 608, wide: true, ratio: '1600 / 608', caption: { en: 'Tet 2024 — fanpage cover', vi: 'Tết 2024 — ảnh bìa fanpage' } },
+      { src: tlitFbJobfair, w: 680, h: 821, ratio: '680 / 760', caption: { en: 'Job Fair 2023 post', vi: 'Bài đăng Job Fair 2023' } },
+      { src: tlitFbIt, w: 665, h: 747, ratio: '680 / 760', caption: { en: '“6 myths about IT” post', vi: 'Bài đăng “6 hiểu lầm”' } },
     ],
   },
   {

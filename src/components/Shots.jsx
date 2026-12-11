@@ -4,9 +4,11 @@ import { ui } from '../data/content.js'
 
 // Gallery of design work: first image wide, the rest side by side, click to zoom.
 // A shot without `src` is shown as a numbered placeholder until its image is added.
+// Optional per shot: `wide` (span both columns), `ratio` (thumbnail aspect ratio),
+// `items` (a composite thumbnail whose pieces open one by one in the lightbox).
 export default function Shots({ shots }) {
   const { t } = useLang()
-  const real = shots.filter((s) => s.src)
+  const real = shots.flatMap((s) => s.items ?? (s.src ? [s] : []))
   const [index, setIndex] = useState(null)
   const boxRef = useRef(null)
   const close = useCallback(() => setIndex(null), [])
@@ -40,10 +42,11 @@ export default function Shots({ shots }) {
     <>
       <div className="pv">
         {shots.map((s, i) => {
-          const cls = `shot ${i === 0 ? 'pv__wide' : ''}`
+          const cls = `shot ${i === 0 || s.wide ? 'pv__wide' : ''}`
+          const style = s.ratio ? { aspectRatio: s.ratio } : undefined
           if (!s.src) {
             return (
-              <div key={i} className={`${cls} shot--empty`}>
+              <div key={i} className={`${cls} shot--empty`} style={style}>
                 <span className="shot__num">{String(i + 1).padStart(2, '0')}</span>
                 <span className="shot__soon">{t(ui.imageSoon)}</span>
                 <span className="shot__caption">{t(s.caption)}</span>
@@ -55,7 +58,8 @@ export default function Shots({ shots }) {
               key={i}
               type="button"
               className={cls}
-              onClick={() => setIndex(real.indexOf(s))}
+              style={style}
+              onClick={() => setIndex(real.indexOf(s.items ? s.items[0] : s))}
               aria-label={`${t(s.caption)} — ${t({ en: 'enlarge', vi: 'phóng to' })}`}
             >
               <img src={s.src} alt={t(s.caption)} width={s.w} height={s.h} loading="lazy" />
