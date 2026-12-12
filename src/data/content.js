@@ -41,6 +41,50 @@ import ptMHomeFull from '../assets/works/pt-m-home-full.jpg'
 import ptMDetailFull from '../assets/works/pt-m-detail-full.jpg'
 import devPortfolioThumb from '../assets/works/dev-portfolio-thumb.webp'
 import devPortfolioFull from '../assets/works/dev-portfolio-full.jpg'
+import slErp01 from '../assets/works/sl-erp-01.webp'
+import slErp02 from '../assets/works/sl-erp-02.webp'
+import slErp03 from '../assets/works/sl-erp-03.webp'
+import slErp05 from '../assets/works/sl-erp-05.webp'
+import slErp11 from '../assets/works/sl-erp-11.webp'
+import slErp14 from '../assets/works/sl-erp-14.webp'
+import slErp19 from '../assets/works/sl-erp-19.webp'
+import slHcmue01 from '../assets/works/sl-hcmue-01.webp'
+import slHcmue05 from '../assets/works/sl-hcmue-05.webp'
+import slHcmue06 from '../assets/works/sl-hcmue-06.webp'
+import slHcmue07 from '../assets/works/sl-hcmue-07.webp'
+import slHcmue12 from '../assets/works/sl-hcmue-12.webp'
+import slHcmue13 from '../assets/works/sl-hcmue-13.webp'
+import slInsobe01 from '../assets/works/sl-insobe-01.webp'
+import slInsobe02 from '../assets/works/sl-insobe-02.webp'
+import slInsobe03 from '../assets/works/sl-insobe-03.webp'
+import slInsobe04 from '../assets/works/sl-insobe-04.webp'
+import slInsobe08 from '../assets/works/sl-insobe-08.webp'
+import slInsobe10 from '../assets/works/sl-insobe-10.webp'
+import slInsobe11 from '../assets/works/sl-insobe-11.webp'
+import slInsobe14 from '../assets/works/sl-insobe-14.webp'
+import slInsobe20 from '../assets/works/sl-insobe-20.webp'
+import slLending01 from '../assets/works/sl-lending-01.webp'
+import slLending02 from '../assets/works/sl-lending-02.webp'
+import slLending03 from '../assets/works/sl-lending-03.webp'
+import slLending06 from '../assets/works/sl-lending-06.webp'
+import slLending11 from '../assets/works/sl-lending-11.webp'
+import slLending12 from '../assets/works/sl-lending-12.webp'
+import slLending15 from '../assets/works/sl-lending-15.webp'
+import slLending16 from '../assets/works/sl-lending-16.webp'
+import slLending23 from '../assets/works/sl-lending-23.webp'
+import slLucbo01 from '../assets/works/sl-lucbo-01.webp'
+import slLucbo02 from '../assets/works/sl-lucbo-02.webp'
+import slLucbo03 from '../assets/works/sl-lucbo-03.webp'
+import slLucbo04 from '../assets/works/sl-lucbo-04.webp'
+import slLucbo08 from '../assets/works/sl-lucbo-08.webp'
+import slLucbo10 from '../assets/works/sl-lucbo-10.webp'
+import slCovers from '../assets/works/sl-covers.webp'
+import slLendingThumb from '../assets/works/sl-lending-thumb.webp'
+import slErpThumb from '../assets/works/sl-erp-thumb.webp'
+import slInsobeThumb from '../assets/works/sl-insobe-thumb.webp'
+import slLucboThumb from '../assets/works/sl-lucbo-thumb.webp'
+import slHcmueThumb from '../assets/works/sl-hcmue-thumb.webp'
+import slChartsThumb from '../assets/works/sl-charts-thumb.webp'
 import tlitPosters from '../assets/works/tlit-posters.webp'
 import tlitMajors from '../assets/works/tlit-majors.webp'
 import tlitVuon from '../assets/works/tlit-vuon.webp'
@@ -205,7 +249,7 @@ export const skillGroups = [
   },
   {
     title: { en: 'Presentation slides', vi: 'Slide thuyết trình' },
-    items: ['Slide decks', 'Slide templates & masters', 'Infographics', 'Charts & diagrams', 'Bilingual slides'],
+    items: ['Thesis defence decks', 'Slide templates & masters', 'Brand templates', 'Infographics', 'Charts & diagrams'],
   },
   {
     title: { en: 'Email & web', vi: 'Email & web' },
@@ -442,27 +486,113 @@ export const projects = [
     category: { en: 'Presentation · Slides', vi: 'Thuyết trình · Slide' },
     title: { en: 'Presentation Slide Design', vi: 'Thiết kế slide thuyết trình' },
     role: { en: 'Slide designer', vi: 'Thiết kế slide' },
-    client: { en: 'Work & study projects', vi: 'Công việc & học tập' },
-    when: '2022 – 2026',
+    client: { en: 'TLU coursework · decks for students', vi: 'Môn học TLU · slide cho sinh viên, học viên' },
+    when: '2024 – 2026',
     summary: {
-      en: 'Slide decks that turn dense content into clear, on-brand pages: one idea per slide, a consistent master layout and visuals that carry the message.',
-      vi: 'Bộ slide biến nội dung dày đặc thành các trang rõ ràng, đúng nhận diện: mỗi slide một ý, bố cục master thống nhất và hình ảnh truyền tải thông điệp.',
+      en: 'Defence and coursework decks for different schools and subjects — data mining, an ERP thesis, HR management, legal history and a master’s proposal — each with its own visual identity built to match the school and the topic.',
+      vi: 'Slide bảo vệ và bài tập cho nhiều trường, nhiều ngành — khai phá dữ liệu, khóa luận ERP, quản trị nhân lực, lịch sử pháp luật và đề cương thạc sĩ — mỗi bộ một nhận diện riêng hợp với trường và chủ đề.',
     },
     points: [
       {
-        en: 'Build a slide master first — grid, type scale, colour and layout variants — so every page stays consistent.',
-        vi: 'Dựng slide master trước — lưới, cỡ chữ, màu sắc và các biến thể bố cục — để mọi trang giữ nhất quán.',
+        en: 'Fit each deck to its context: the Thang Long University brand template for a thesis, deep blue for HCMUE, heritage browns and royal illustrations for Vietnamese legal history.',
+        vi: 'Mỗi bộ hợp với bối cảnh: template nhận diện ĐH Thăng Long cho khóa luận, xanh đậm cho HCMUE, tông nâu cổ và minh họa cung đình cho môn lịch sử pháp luật.',
       },
       {
-        en: 'Turn text and numbers into diagrams, charts and icons, keeping each slide readable from the back of the room.',
-        vi: 'Chuyển chữ và số liệu thành sơ đồ, biểu đồ và icon, giữ mỗi slide dễ đọc từ cuối phòng.',
+        en: 'A consistent master per deck — section dividers, numbered agendas, card layouts and one idea per slide — so a 20-slide defence stays easy to follow.',
+        vi: 'Mỗi bộ có master thống nhất — slide chương, mục lục đánh số, bố cục thẻ, mỗi slide một ý — để bộ 20 slide bảo vệ vẫn dễ theo dõi.',
+      },
+      {
+        en: 'Turn numbers and processes into visuals: bar and pie charts, a confusion matrix, layered architecture diagrams and research timelines.',
+        vi: 'Biến số liệu và quy trình thành hình: biểu đồ cột, biểu đồ tròn, ma trận nhầm lẫn, sơ đồ kiến trúc nhiều tầng và tiến trình nghiên cứu.',
       },
     ],
-    tools: ['PowerPoint', 'Canva', 'Illustrator'],
+    tools: ['Canva', 'PowerPoint'],
     shots: [
-      { ratio: '16 / 9', caption: { en: 'Title & cover slides', vi: 'Slide bìa & tiêu đề' } },
-      { ratio: '16 / 9', caption: { en: 'Content & diagram slides', vi: 'Slide nội dung & sơ đồ' } },
-      { ratio: '16 / 9', caption: { en: 'Charts & infographics', vi: 'Biểu đồ & infographic' } },
+      {
+        src: slCovers, w: 2000, h: 600, ratio: '2000 / 600',
+        caption: { en: 'Cover slides from five decks', vi: 'Slide bìa của 5 bộ slide' },
+        items: [
+          { src: slInsobe01, w: 1600, h: 900, caption: { en: 'Compensation thesis — cover', vi: 'Đề án chế độ đãi ngộ — bìa' } },
+          { src: slErp01, w: 1600, h: 900, caption: { en: 'ERP – AI chatbot thesis — cover', vi: 'Khóa luận ERP – AI Chatbot — bìa' } },
+          { src: slLending01, w: 1600, h: 900, caption: { en: 'Lending Club data mining — cover', vi: 'Khai phá dữ liệu Lending Club — bìa' } },
+          { src: slLucbo01, w: 1600, h: 900, caption: { en: 'Six Ministries reform — cover', vi: 'Cải cách Lục Bộ — bìa' } },
+          { src: slHcmue01, w: 1600, h: 900, caption: { en: 'HCMUE thesis proposal — cover', vi: 'Đề cương luận văn HCMUE — bìa' } },
+        ],
+      },
+      {
+        src: slLendingThumb, w: 960, h: 564, ratio: '960 / 564',
+        caption: { en: 'Lending Club data mining · Canva', vi: 'Khai phá dữ liệu Lending Club · Canva' },
+        items: [
+          { src: slLending01, w: 1600, h: 900, caption: { en: 'Lending Club data mining — slide 1/7', vi: 'Khai phá dữ liệu Lending Club — slide 1/7' } },
+          { src: slLending02, w: 1600, h: 900, caption: { en: 'Lending Club data mining — slide 2/7', vi: 'Khai phá dữ liệu Lending Club — slide 2/7' } },
+          { src: slLending03, w: 1600, h: 900, caption: { en: 'Lending Club data mining — slide 3/7', vi: 'Khai phá dữ liệu Lending Club — slide 3/7' } },
+          { src: slLending06, w: 1600, h: 900, caption: { en: 'Lending Club data mining — slide 4/7', vi: 'Khai phá dữ liệu Lending Club — slide 4/7' } },
+          { src: slLending11, w: 1600, h: 900, caption: { en: 'Lending Club data mining — slide 5/7', vi: 'Khai phá dữ liệu Lending Club — slide 5/7' } },
+          { src: slLending12, w: 1600, h: 900, caption: { en: 'Lending Club data mining — slide 6/7', vi: 'Khai phá dữ liệu Lending Club — slide 6/7' } },
+          { src: slLending16, w: 1600, h: 900, caption: { en: 'Lending Club data mining — slide 7/7', vi: 'Khai phá dữ liệu Lending Club — slide 7/7' } },
+        ],
+      },
+      {
+        src: slErpThumb, w: 960, h: 564, ratio: '960 / 564',
+        caption: { en: 'ERP thesis defence · TLU template · PowerPoint', vi: 'Bảo vệ khóa luận ERP · template TLU · PowerPoint' },
+        items: [
+          { src: slErp01, w: 1600, h: 900, caption: { en: 'ERP – AI chatbot thesis — slide 1/6', vi: 'Khóa luận ERP – AI Chatbot — slide 1/6' } },
+          { src: slErp02, w: 1600, h: 900, caption: { en: 'ERP – AI chatbot thesis — slide 2/6', vi: 'Khóa luận ERP – AI Chatbot — slide 2/6' } },
+          { src: slErp03, w: 1600, h: 900, caption: { en: 'ERP – AI chatbot thesis — slide 3/6', vi: 'Khóa luận ERP – AI Chatbot — slide 3/6' } },
+          { src: slErp05, w: 1600, h: 900, caption: { en: 'ERP – AI chatbot thesis — slide 4/6', vi: 'Khóa luận ERP – AI Chatbot — slide 4/6' } },
+          { src: slErp11, w: 1600, h: 900, caption: { en: 'ERP – AI chatbot thesis — slide 5/6', vi: 'Khóa luận ERP – AI Chatbot — slide 5/6' } },
+          { src: slErp14, w: 1600, h: 900, caption: { en: 'ERP – AI chatbot thesis — slide 6/6', vi: 'Khóa luận ERP – AI Chatbot — slide 6/6' } },
+        ],
+      },
+      {
+        src: slInsobeThumb, w: 960, h: 564, ratio: '960 / 564',
+        caption: { en: 'Compensation thesis defence · Canva', vi: 'Bảo vệ đề án chế độ đãi ngộ · Canva' },
+        items: [
+          { src: slInsobe01, w: 1600, h: 900, caption: { en: 'Compensation thesis — slide 1/7', vi: 'Đề án chế độ đãi ngộ — slide 1/7' } },
+          { src: slInsobe02, w: 1600, h: 900, caption: { en: 'Compensation thesis — slide 2/7', vi: 'Đề án chế độ đãi ngộ — slide 2/7' } },
+          { src: slInsobe03, w: 1600, h: 900, caption: { en: 'Compensation thesis — slide 3/7', vi: 'Đề án chế độ đãi ngộ — slide 3/7' } },
+          { src: slInsobe04, w: 1600, h: 900, caption: { en: 'Compensation thesis — slide 4/7', vi: 'Đề án chế độ đãi ngộ — slide 4/7' } },
+          { src: slInsobe08, w: 1600, h: 900, caption: { en: 'Compensation thesis — slide 5/7', vi: 'Đề án chế độ đãi ngộ — slide 5/7' } },
+          { src: slInsobe11, w: 1600, h: 900, caption: { en: 'Compensation thesis — slide 6/7', vi: 'Đề án chế độ đãi ngộ — slide 6/7' } },
+          { src: slInsobe20, w: 1600, h: 900, caption: { en: 'Compensation thesis — slide 7/7', vi: 'Đề án chế độ đãi ngộ — slide 7/7' } },
+        ],
+      },
+      {
+        src: slLucboThumb, w: 960, h: 564, ratio: '960 / 564',
+        caption: { en: 'Six Ministries reform · Hanoi Law University · Canva', vi: 'Cải cách Lục Bộ · ĐH Luật Hà Nội · Canva' },
+        items: [
+          { src: slLucbo01, w: 1600, h: 900, caption: { en: 'Six Ministries reform — slide 1/6', vi: 'Cải cách Lục Bộ — slide 1/6' } },
+          { src: slLucbo02, w: 1600, h: 900, caption: { en: 'Six Ministries reform — slide 2/6', vi: 'Cải cách Lục Bộ — slide 2/6' } },
+          { src: slLucbo03, w: 1600, h: 900, caption: { en: 'Six Ministries reform — slide 3/6', vi: 'Cải cách Lục Bộ — slide 3/6' } },
+          { src: slLucbo04, w: 1600, h: 900, caption: { en: 'Six Ministries reform — slide 4/6', vi: 'Cải cách Lục Bộ — slide 4/6' } },
+          { src: slLucbo08, w: 1600, h: 900, caption: { en: 'Six Ministries reform — slide 5/6', vi: 'Cải cách Lục Bộ — slide 5/6' } },
+          { src: slLucbo10, w: 1600, h: 900, caption: { en: 'Six Ministries reform — slide 6/6', vi: 'Cải cách Lục Bộ — slide 6/6' } },
+        ],
+      },
+      {
+        src: slHcmueThumb, w: 960, h: 564, ratio: '960 / 564',
+        caption: { en: 'Master’s proposal · HCMUE · Canva', vi: 'Đề cương thạc sĩ · ĐH Sư phạm TP.HCM · Canva' },
+        items: [
+          { src: slHcmue01, w: 1600, h: 900, caption: { en: 'HCMUE thesis proposal — slide 1/6', vi: 'Đề cương luận văn HCMUE — slide 1/6' } },
+          { src: slHcmue05, w: 1600, h: 900, caption: { en: 'HCMUE thesis proposal — slide 2/6', vi: 'Đề cương luận văn HCMUE — slide 2/6' } },
+          { src: slHcmue06, w: 1600, h: 900, caption: { en: 'HCMUE thesis proposal — slide 3/6', vi: 'Đề cương luận văn HCMUE — slide 3/6' } },
+          { src: slHcmue07, w: 1600, h: 900, caption: { en: 'HCMUE thesis proposal — slide 4/6', vi: 'Đề cương luận văn HCMUE — slide 4/6' } },
+          { src: slHcmue12, w: 1600, h: 900, caption: { en: 'HCMUE thesis proposal — slide 5/6', vi: 'Đề cương luận văn HCMUE — slide 5/6' } },
+          { src: slHcmue13, w: 1600, h: 900, caption: { en: 'HCMUE thesis proposal — slide 6/6', vi: 'Đề cương luận văn HCMUE — slide 6/6' } },
+        ],
+      },
+      {
+        src: slChartsThumb, w: 960, h: 564, ratio: '960 / 564',
+        caption: { en: 'Charts & infographics', vi: 'Biểu đồ & infographic' },
+        items: [
+          { src: slInsobe10, w: 1600, h: 900, caption: { en: 'Compensation thesis — Bar chart — business results', vi: 'Đề án chế độ đãi ngộ — Biểu đồ cột — kết quả kinh doanh' } },
+          { src: slInsobe14, w: 1600, h: 900, caption: { en: 'Compensation thesis — Survey scores chart', vi: 'Đề án chế độ đãi ngộ — Biểu đồ điểm khảo sát' } },
+          { src: slLending15, w: 1600, h: 900, caption: { en: 'Lending Club data mining — Pie chart — loan status', vi: 'Khai phá dữ liệu Lending Club — Biểu đồ tròn — trạng thái khoản vay' } },
+          { src: slLending23, w: 1600, h: 900, caption: { en: 'Lending Club data mining — Confusion matrix', vi: 'Khai phá dữ liệu Lending Club — Ma trận nhầm lẫn' } },
+          { src: slErp19, w: 1600, h: 900, caption: { en: 'ERP – AI chatbot thesis — Model accuracy figures', vi: 'Khóa luận ERP – AI Chatbot — Chỉ số độ chính xác mô hình' } },
+          { src: slHcmue13, w: 1600, h: 900, caption: { en: 'HCMUE thesis proposal — Research timeline', vi: 'Đề cương luận văn HCMUE — Tiến trình nghiên cứu' } },
+        ],
+      },
     ],
   },
   {
