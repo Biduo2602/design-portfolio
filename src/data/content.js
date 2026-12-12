@@ -95,8 +95,8 @@ export const ui = {
   heroKicker: { en: 'Graphic Designer', vi: 'Graphic Designer' },
   heroBy: { en: 'by', vi: 'bởi' },
   heroTagline: {
-    en: 'Editorial layout · Newsletters · Event & social media visuals · Web & UI',
-    vi: 'Dàn trang ấn phẩm · Bản tin · Hình ảnh sự kiện & mạng xã hội · Web & UI',
+    en: 'Editorial layout · Newsletters · Event & social media visuals · Presentation slides · Web & UI',
+    vi: 'Dàn trang ấn phẩm · Bản tin · Hình ảnh sự kiện & mạng xã hội · Slide thuyết trình · Web & UI',
   },
   marquee: ['BUI BINH DUONG', '2026', 'DESIGN PORTFOLIO', 'GRAPHIC DESIGNER'],
   aboutTitle: { en: 'About me', vi: 'Về tôi' },
@@ -163,7 +163,7 @@ export const about = {
     { value: '4+', unit: { en: 'yrs', vi: 'năm' }, label: { en: 'Designing since 2022', vi: 'Thiết kế từ 2022' } },
     { value: '2', unit: '', label: { en: 'FTU newsletter series', vi: 'Dòng bản tin FTU' } },
     { value: 'EN', unit: '/VI', label: { en: 'Bilingual layouts', vi: 'Dàn trang song ngữ' } },
-    { value: '4', unit: '', label: { en: 'Featured works', vi: 'Ấn phẩm tiêu biểu' } },
+    { value: '5', unit: '', label: { en: 'Featured works', vi: 'Ấn phẩm tiêu biểu' } },
   ],
 }
 
@@ -204,12 +204,16 @@ export const skillGroups = [
     items: ['Posters', 'Banners', 'Social media visuals', 'Content calendar'],
   },
   {
+    title: { en: 'Presentation slides', vi: 'Slide thuyết trình' },
+    items: ['Slide decks', 'Slide templates & masters', 'Infographics', 'Charts & diagrams', 'Bilingual slides'],
+  },
+  {
     title: { en: 'Email & web', vi: 'Email & web' },
     items: ['Mailchimp', 'HTML email', 'WordPress', 'HTML / CSS', 'Figma → code'],
   },
   {
     title: { en: 'Tools', vi: 'Công cụ' },
-    items: ['Adobe Illustrator', 'Adobe Photoshop', 'Figma', 'Canva', 'Mailchimp', 'Mailjet', 'WordPress'],
+    items: ['Adobe Illustrator', 'Adobe Photoshop', 'Figma', 'Canva', 'PowerPoint', 'Mailchimp', 'Mailjet', 'WordPress'],
   },
 ]
 
@@ -431,6 +435,34 @@ export const projects = [
       { src: tlitTetCover, w: 1600, h: 608, wide: true, ratio: '1600 / 608', caption: { en: 'Tet 2024 — fanpage cover', vi: 'Tết 2024 — ảnh bìa fanpage' } },
       { src: tlitFbJobfair, w: 680, h: 821, ratio: '680 / 760', caption: { en: 'Job Fair 2023 post', vi: 'Bài đăng Job Fair 2023' } },
       { src: tlitFbIt, w: 665, h: 747, ratio: '680 / 760', caption: { en: '“6 myths about IT” post', vi: 'Bài đăng “6 hiểu lầm”' } },
+    ],
+  },
+  {
+    id: 'slides',
+    category: { en: 'Presentation · Slides', vi: 'Thuyết trình · Slide' },
+    title: { en: 'Presentation Slide Design', vi: 'Thiết kế slide thuyết trình' },
+    role: { en: 'Slide designer', vi: 'Thiết kế slide' },
+    client: { en: 'Work & study projects', vi: 'Công việc & học tập' },
+    when: '2022 – 2026',
+    summary: {
+      en: 'Slide decks that turn dense content into clear, on-brand pages: one idea per slide, a consistent master layout and visuals that carry the message.',
+      vi: 'Bộ slide biến nội dung dày đặc thành các trang rõ ràng, đúng nhận diện: mỗi slide một ý, bố cục master thống nhất và hình ảnh truyền tải thông điệp.',
+    },
+    points: [
+      {
+        en: 'Build a slide master first — grid, type scale, colour and layout variants — so every page stays consistent.',
+        vi: 'Dựng slide master trước — lưới, cỡ chữ, màu sắc và các biến thể bố cục — để mọi trang giữ nhất quán.',
+      },
+      {
+        en: 'Turn text and numbers into diagrams, charts and icons, keeping each slide readable from the back of the room.',
+        vi: 'Chuyển chữ và số liệu thành sơ đồ, biểu đồ và icon, giữ mỗi slide dễ đọc từ cuối phòng.',
+      },
+    ],
+    tools: ['PowerPoint', 'Canva', 'Illustrator'],
+    shots: [
+      { ratio: '16 / 9', caption: { en: 'Title & cover slides', vi: 'Slide bìa & tiêu đề' } },
+      { ratio: '16 / 9', caption: { en: 'Content & diagram slides', vi: 'Slide nội dung & sơ đồ' } },
+      { ratio: '16 / 9', caption: { en: 'Charts & infographics', vi: 'Biểu đồ & infographic' } },
     ],
   },
   {
