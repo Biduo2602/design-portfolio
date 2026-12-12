@@ -18,7 +18,7 @@ export default function Contact() {
 
         <div className="contact__actions">
           <EmailMenu />
-          <a className="btn btn--ghost" href={profile.cv} download>
+          <a className="btn btn--ghost" href={t(profile.cv)} download>
             <Download /> {t(ui.downloadCv)}
           </a>
         </div>

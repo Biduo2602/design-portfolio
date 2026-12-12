@@ -37,7 +37,7 @@ export default function Nav() {
           <span className={lang === 'en' ? 'is-active' : ''}>EN</span>
           <span className={lang === 'vi' ? 'is-active' : ''}>VI</span>
         </button>
-        <a className="btn btn--small" href={profile.cv} download>
+        <a className="btn btn--small" href={t(profile.cv)} download>
           <Download /> <span className="hide-sm">{t(ui.downloadCv)}</span>
         </a>
         <button
