@@ -117,7 +117,7 @@ export const profile = {
   // The developer portfolio: linked as "the other side" of the profile.
   devPortfolio: 'https://portfolio.duong-bui.workers.dev',
   devPortfolioLabel: 'portfolio.duong-bui.workers.dev',
-  cv: '/Bui-Binh-Duong-CV.pdf',
+  cv: '/Bui-Binh-Duong-Design-CV.pdf',
   // Put a portrait at public/avatar.jpg — the About section falls back to initials if it is missing.
   avatar: '/avatar.jpg',
   year: '2026',
